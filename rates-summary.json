@@ -1,0 +1,208 @@
+{
+  "tokenSelector": ".dynamic-token",
+  "tokenSyntax": {
+    "symbolStart": "[",
+    "symbolEnd": "]"
+  },
+  "tokens": {
+    "prime_rate": {
+      "api": "gicRates",
+      "name": "prime",
+      "prop": "rate",
+      "array": {
+        "key": "data",
+        "index": 0
+      },
+      "format": {
+        "type": "rateMed",
+        "showSymbol": true
+      }
+    },
+    "prime_rate_date": {
+      "api": "gicRates",
+      "name": "prime",
+      "prop": "date",
+      "array": {
+        "key": "data",
+        "index": 0
+      },
+      "format": {
+        "type": "date"
+      }
+    },
+    "bank_of_canada_rate": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "rate",
+      "array": {
+        "key": "data",
+        "index": 0
+      },
+      "format": {
+        "type": "rateMed",
+        "showSymbol": true
+      }
+    },
+    "bank_of_canada_rate_date": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "date",
+      "array": {
+        "key": "data",
+        "index": 0
+      },
+      "format": {
+        "type": "date"
+      }
+    },
+    "cad_bns_rate": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "rate",
+      "array": {
+        "key": "data",
+        "index": 1
+      },
+      "format": {
+        "type": "rateMed",
+        "showSymbol": true
+      }
+    },
+    "cad_bns_rate_date": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "date",
+      "array": {
+        "key": "data",
+        "index": 1
+      },
+      "format": {
+        "type": "date"
+      }
+    },
+    "usd_bns_rate": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "rate",
+      "array": {
+        "key": "data",
+        "index": 2
+      },
+      "format": {
+        "type": "rateMed",
+        "showSymbol": true
+      }
+    },
+    "usd_bns_rate_date": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "date",
+      "array": {
+        "key": "data",
+        "index": 2
+      },
+      "format": {
+        "type": "date"
+      }
+    },
+    "usd_fed_rate": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "rate",
+      "array": {
+        "key": "data",
+        "index": 3
+      },
+      "format": {
+        "type": "rateMed",
+        "showSymbol": true
+      }
+    },
+    "usd_fed_rate_date": {
+      "api": "gicRates",
+      "name": "base",
+      "prop": "date",
+      "array": {
+        "key": "data",
+        "index": 3
+      },
+      "format": {
+        "type": "date"
+      }
+    }
+  },
+  "endpoints": {
+    "gicRates": {
+      "base": {
+        "url": "https://dmtsms.scotiabank.com/api/rates/daily/benchmark",
+        "propKey": {
+          "label": "LABEL",
+          "rate": "RATE",
+          "date": "DATE"
+        }
+      },
+      "prime": {
+        "url": "https://dmtsms.scotiabank.com/api/rates/daily/prime",
+        "propKey": {
+          "rate": "PRIME_RATE",
+          "date": "CHANGED_DATE"
+        }
+      },
+      "stnr": "https://dmtsms.scotiabank.com/api/rates/daily/snonredeemable",
+      "ltnr": "https://dmtsms.scotiabank.com/api/rates/daily/lnonredeemgic",
+      "cashable": "https://dmtsms.scotiabank.com/api/rates/daily/cashablegic",
+      "guaranteedIncome": "https://dmtsms.scotiabank.com/api/rates/daily/gio",
+      "special": "https://dmtsms.scotiabank.com/api/rates/daily/specialgic",
+      "ipgicCurrent": "https://dmtsms.scotiabank.com/api/rates/daily/ipgicc",
+      "ipgicMatured": "https://dmtsms.scotiabank.com/api/rates/daily/ipgicm",
+      "marketLinked": "https://dmtsms.scotiabank.com/api/rates/daily/mlgic"
+    },
+    "fxRates": {
+      "url": "https://dmtsms.scotiabank.com/rates/fxr/getRates",
+      "fields": [
+        "EFFECTIVE_DATE",
+        "CURRENCY_CODE",
+        "CLIENT_BUY",
+        "CLIENT_SELL"
+      ]
+    },
+    "mortgageRates": {
+      "variable": "https://dmtsms.scotiabank.com/api/rates/daily/varmortgage",
+      "standard": "https://dmtsms.scotiabank.com/api/rates/daily/nonspecialmortgage",
+      "closedTermFixed": "https://dmtsms.scotiabank.com/api/rates/daily/varmortgage"
+    },
+    "d2dRates": {
+      "momentumSavings": "https://dmtsms.scotiabank.com/api/rates/daily/momsaving",
+      "momentumPlusSavings": "https://dmtsms.scotiabank.com/api/rates/daily/mompsaving",
+      "nonSpecializedAccountRates": "https://dmtsms.scotiabank.com/api/rates/daily/nonspecialaccountnew"
+    },
+    "epgic": {
+      "growthCurrent": "https://dmtsms.scotiabank.com/api/rates/daily/epgrc",
+      "growthMatured": "https://dmtsms.scotiabank.com/api/rates/daily/epgrm",
+      "incomeCurrent": "https://dmtsms.scotiabank.com/api/rates/daily/epcic",
+      "incomeMatured": "https://dmtsms.scotiabank.com/api/rates/daily/epcim"
+    },
+    "mutualFunds": {
+      "usdExchangeRates": "https://dmtsms.scotiabank.com/api/rates/mfr/us",
+      "priceTablesRates": "https://dmtsms.scotiabank.com/api/rates/mfr/ca",
+      "fundFacts": "https://dmtsms.scotiabank.com/api/rates/mfr/ff",
+      "ratesOfReturn": "https://dmtsms.scotiabank.com/api/rates/mfr/ror",
+      "monthlyDistribution": "https://dmtsms.scotiabank.com/api/rates/mfr/dist",
+      "annualDistributions": "https://dmtsms.scotiabank.com/api/rates/mfr/dist"
+    },
+    "accountRates": {
+      "businessAccountRates": "https://dmtsms.scotiabank.com/api/rates/daily/businessaccount",
+      "businessRightSize": "https://dmtsms.scotiabank.com/api/rates/daily/businessrightsize"
+    },
+    "pressRelease": {
+      "en": "https://scotiabank.investorroom.com/api/newsfeed_releases/list.php?format=json",
+      "fr": "https://scotiabank-fr.investorroom.com/api/newsfeed_releases/list.php?format=json",
+      "es": "https://scotiabank-es.investorroom.com/api/newsfeed_releases/list.php?format=json"
+    }
+  },
+  "locales": [
+    "en_ca",
+    "fr_ca",
+    "es_mx"
+  ]
+}

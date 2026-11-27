@@ -1,0 +1,605 @@
+.bns_button {
+  display: inline-block;
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: var(--bg-button, #ec111a);
+  border-radius: 5px;
+  color: var(--text-button, #ffffff);
+  font-weight: bold;
+  font-size: 0.9em;
+  text-align: center;
+  border: none;
+  text-decoration: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bns_button:hover {
+  background-color: var(--bg-button-hover, #c80e16);
+  border-color: var(--border-button-hover, #c80e16);
+  color: var(--text-button-hover, #ffffff);
+}
+
+.bns_button:active {
+  background-color: var(--bg-button-active, #a30b12);
+  border-color: var(--border-button-active, #a30b12);
+  color: var(--text-button-active, #ffffff);
+}
+
+.bns_button.bns_button_danger {
+  background-color: var(--bg-button-danger, #b71c1c);
+  border-color: var(--border-button-danger, #b71c1c);
+  color: var(--text-button-danger, #ffffff);
+}
+
+.bns_button.bns_button_danger:hover {
+  background-color: var(--bg-button-danger-hover, #961414);
+  border-color: var(--border-button-danger-hover, #961414);
+  color: var(--text-button-danger-hover, #ffffff);
+}
+
+.bns_button.bns_button_danger:active {
+  background-color: var(--bg-button-danger-active, #750e0e);
+  border-color: var(--border-button-danger-active, #750e0e);
+  color: var(--text-button-danger-active, #ffffff);
+}
+
+@font-face {
+  font-family: "Scotiabank-Light";
+  src: url(font/Scotiabank-Light.eot);
+  src:
+    url(font/Scotiabank-Light.eot?#iefix) format("embedded-opentype"),
+    url(font/Scotiabank-Light.woff) format("woff"),
+    url(font/Scotiabank-Light.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Scotiabank-Regular";
+  src: url(font/Scotiabank-Regular.eot);
+  src:
+    url(font/Scotiabank-Regular.eot?#iefix) format("embedded-opentype"),
+    url(font/Scotiabank-Regular.woff) format("woff"),
+    url(font/Scotiabank-Regular.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Scotiabank-Bold";
+  src: url(font/Scotiabank-Bold.eot);
+  src:
+    url(font/Scotiabank-Bold.eot?#iefix) format("embedded-opentype"),
+    url(font/Scotiabank-Bold.woff) format("woff"),
+    url(font/Scotiabank-Bold.ttf) format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "FontAwesome";
+  src: url(/assets/webfonts/fa-solid-900.eot);
+  src:
+    url(/assets/webfonts/fa-solid-900.eot?#iefix) format("embedded-opentype"),
+    url(/assets/webfonts/fa-solid-900.woff2) format("woff2"),
+    url(/assets/webfonts/fa-solid-900.woff) format("woff"),
+    url(/assets/webfonts/fa-solid-900.ttf) format("truetype"),
+    url(/assets/webfonts/fa-solid-900.svg#fontawesome) format("svg");
+  font-weight: 900;
+  font-style: normal;
+}
+
+[class^="icon_bns_"]:before {
+  font-family: "FontAwesome";
+  font-weight: 900;
+}
+
+.icon_bns_menu_open:before {
+  content: "\f0c9";
+}
+
+.icon_bns_menu_close:before {
+  content: "\f00d";
+}
+
+.icon_bns_menu_open_white:before {
+  color: #fff;
+  content: "\f0c9";
+}
+
+.icon_bns_menu_close_white:before {
+  color: #fff;
+  content: "\f00d";
+}
+
+.icon_bns_info:before {
+  content: "\f05a";
+}
+
+.icon_bns_caret_right:before {
+  content: "\f0da";
+}
+
+.icon_bns_caret_down:before {
+  content: "\f0d7";
+}
+
+.icon_bns_caret_left:before {
+  content: "\f0d9";
+}
+
+.icon_bns_plus:before {
+  content: "\f067";
+}
+
+.icon_bns_minus:before {
+  content: "\f068";
+}
+
+.icon_bns_home:before {
+  content: "\f015";
+}
+
+.icon_bns_close:before {
+  content: "\f00d";
+}
+
+.icon_bns_exclamation:before {
+  content: "\f12a";
+}
+
+.icon_bns_user:before {
+  content: "\f007";
+}
+
+.icon_bns_alert:before {
+  content: "\f071";
+}
+
+.icon_bns_lock:before {
+  content: "\f023";
+}
+
+.icon_bns_unlock:before {
+  content: "\f09c";
+}
+
+.icon_bns_download:before {
+  content: "\f019";
+}
+
+.icon_bns_upload:before {
+  content: "\f093";
+}
+
+.icon_bns_search:before {
+  content: "\f002";
+}
+
+.icon_bns_check:before {
+  content: "\f00c";
+}
+
+.icon_bns_arrow_right:before {
+  content: "\f061";
+}
+
+.icon_bns_arrow_left:before {
+  content: "\f060";
+}
+
+.icon_bns_arrow_up:before {
+  content: "\f062";
+}
+
+.icon_bns_arrow_down:before {
+  content: "\f063";
+}
+
+.icon_bns_chevron_right:before {
+  content: "\f054";
+}
+
+.icon_bns_chevron_left:before {
+  content: "\f053";
+}
+
+.icon_bns_chevron_up:before {
+  content: "\f077";
+}
+
+.icon_bns_chevron_down:before {
+  content: "\f078";
+}
+
+.icon_bns_external_link:before {
+  content: "\f35d";
+}
+
+.icon_bns_calendar:before {
+  content: "\f133";
+}
+
+.icon_bns_clock:before {
+  content: "\f017";
+}
+
+.icon_bns_mail:before {
+  content: "\f0e0";
+}
+
+.icon_bns_phone:before {
+  content: "\f095";
+}
+
+.icon_bns_print:before {
+  content: "\f02f";
+}
+
+.icon_bns_trash:before {
+  content: "\f1f8";
+}
+
+.icon_bns_edit:before {
+  content: "\f044";
+}
+
+.icon_bns_cog:before {
+  content: "\f013";
+}
+
+.icon_bns_refresh:before {
+  content: "\f2f1";
+}
+
+.icon_bns_filter:before {
+  content: "\f0b0";
+}
+
+.icon_bns_sort:before {
+  content: "\f0dc";
+}
+
+.icon_bns_star:before {
+  content: "\f005";
+}
+
+.icon_bns_heart:before {
+  content: "\f004";
+}
+
+.icon_bns_eye:before {
+  content: "\f06e";
+}
+
+.icon_bns_eye_slash:before {
+  content: "\f070";
+}
+
+.icon_bns_bell:before {
+  content: "\f0f3";
+}
+
+.icon_bns_comment:before {
+  content: "\f075";
+}
+
+.icon_bns_share:before {
+  content: "\f1e0";
+}
+
+.icon_bns_link:before {
+  content: "\f0c1";
+}
+
+.icon_bns_paperclip:before {
+  content: "\f0c6";
+}
+
+.icon_bns_file:before {
+  content: "\f15b";
+}
+
+.icon_bns_folder:before {
+  content: "\f07b";
+}
+
+.icon_bns_credit_card:before {
+  content: "\f09d";
+}
+
+.icon_bns_money:before {
+  content: "\f0d6";
+}
+
+.icon_bns_chart:before {
+  content: "\f201";
+}
+
+.icon_bns_globe:before {
+  content: "\f0ac";
+}
+
+.icon_bns_map_marker:before {
+  content: "\f3c5";
+}
+
+.icon_bns_building:before {
+  content: "\f1ad";
+}
+
+.icon_bns_shield:before {
+  content: "\f3ed";
+}
+
+.icon_bns_key:before {
+  content: "\f084";
+}
+
+.icon_bns_tag:before {
+  content: "\f02b";
+}
+
+.icon_bns_bookmark:before {
+  content: "\f02e";
+}
+
+.icon_bns_flag:before {
+  content: "\f024";
+}
+
+.icon_bns_question:before {
+  content: "\f128";
+}
+
+.icon_bns_ban:before {
+  content: "\f05e";
+}
+
+.icon_bns_sync:before {
+  content: "\f021";
+}
+
+.icon_bns_spinner:before {
+  content: "\f110";
+}
+
+.icon_bns_circle_check:before {
+  content: "\f058";
+}
+
+.icon_bns_circle_xmark:before {
+  content: "\f057";
+}
+
+.icon_bns_circle_info:before {
+  content: "\f05a";
+}
+
+.icon_bns_circle_exclamation:before {
+  content: "\f06a";
+}
+
+.icon_bns_square_check:before {
+  content: "\f14a";
+}
+
+.icon_bns_square_plus:before {
+  content: "\f0fe";
+}
+
+.icon_bns_square_minus:before {
+  content: "\f146";
+}
+
+.icon_bns_bars:before {
+  content: "\f0c9";
+}
+
+.icon_bns_ellipsis_v:before {
+  content: "\f142";
+}
+
+.icon_bns_ellipsis_h:before {
+  content: "\f141";
+}
+
+.icon_bns_sliders:before {
+  content: "\f1de";
+}
+
+.icon_bns_copy:before {
+  content: "\f0c5";
+}
+
+.icon_bns_paste:before {
+  content: "\f0ea";
+}
+
+.icon_bns_cut:before {
+  content: "\f0c4";
+}
+
+.icon_bns_undo:before {
+  content: "\f0e2";
+}
+
+.icon_bns_redo:before {
+  content: "\f01e";
+}
+
+.icon_bns_save:before {
+  content: "\f0c7";
+}
+
+.icon_bns_folder_open:before {
+  content: "\f07c";
+}
+
+.icon_bns_file_alt:before {
+  content: "\f15c";
+}
+
+.icon_bns_file_pdf:before {
+  content: "\f1c1";
+}
+
+.icon_bns_file_csv:before {
+  content: "\f6dd";
+}
+
+.icon_bns_file_excel:before {
+  content: "\f1c3";
+}
+
+.icon_bns_file_word:before {
+  content: "\f1c2";
+}
+
+.icon_bns_file_code:before {
+  content: "\f1c9";
+}
+
+.icon_bns_terminal:before {
+  content: "\f120";
+}
+
+.icon_bns_database:before {
+  content: "\f1c0";
+}
+
+.icon_bns_server:before {
+  content: "\f233";
+}
+
+.icon_bns_cloud:before {
+  content: "\f0c2";
+}
+
+.icon_bns_cloud_upload:before {
+  content: "\f0ee";
+}
+
+.icon_bns_cloud_download:before {
+  content: "\f0ed";
+}
+
+.icon_bns_wifi:before {
+  content: "\f1eb";
+}
+
+.icon_bns_bolt:before {
+  content: "\f0e7";
+}
+
+.icon_bns_power_off:before {
+  content: "\f011";
+}
+
+.icon_bns_volume_up:before {
+  content: "\f028";
+}
+
+.icon_bns_volume_mute:before {
+  content: "\f6a9";
+}
+
+.icon_bns_play:before {
+  content: "\f04b";
+}
+
+.icon_bns_pause:before {
+  content: "\f04c";
+}
+
+.icon_bns_stop:before {
+  content: "\f04d";
+}
+
+.icon_bns_step_forward:before {
+  content: "\f051";
+}
+
+.icon_bns_step_backward:before {
+  content: "\f048";
+}
+
+.icon_bns_expand:before {
+  content: "\f065";
+}
+
+.icon_bns_compress:before {
+  content: "\f066";
+}
+
+.icon_bns_external_link_alt:before {
+  content: "\f35d";
+}
+
+.icon_bns_sign_in:before {
+  content: "\f2f6";
+}
+
+.icon_bns_sign_out:before {
+  content: "\f2f5";
+}
+
+.icon_bns_user_plus:before {
+  content: "\f234";
+}
+
+.icon_bns_user_check:before {
+  content: "\f4fc";
+}
+
+.icon_bns_users:before {
+  content: "\f0c0";
+}
+
+.icon_bns_id_card:before {
+  content: "\f2c2";
+}
+
+.icon_bns_address_book:before {
+  content: "\f2b9";
+}
+
+.icon_bns_briefcase:before {
+  content: "\f0b1";
+}
+
+.icon_bns_clipboard:before {
+  content: "\f328";
+}
+
+.icon_bns_clipboard_check:before {
+  content: "\f46c";
+}
+
+.icon_bns_tasks:before {
+  content: "\f0ae";
+}
+
+.icon_bns_list:before {
+  content: "\f03a";
+}
+
+.icon_bns_table:before {
+  content: "\f0ce";
+}
+
+.icon_bns_columns:before {
+  content: "\f0db";
+}
+
+.icon_bns_th_large:before {
+  content: "\f009";
+}
+
+.icon_bns_th:before {
+  content: "\f00a";
+}
+
+.icon_bns_th_list:before {
+  content: "\f00b";
+}
