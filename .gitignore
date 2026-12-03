@@ -1,1 +1,6 @@
 *.py
+
+# Local secrets and SQLite databases
+.env
+*.db
+*.sqlite
