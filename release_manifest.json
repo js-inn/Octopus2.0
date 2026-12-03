@@ -1,0 +1,8 @@
+{
+  "bundle_sha256": "3518bc0d463ba255520c3895e2b8ee6db6089218dac852a28ffe38d767d38800",
+  "file_count": 1,
+  "files": {
+    "release_hashes.py": "1c66cb4a01d39aecb9f80a4e1905ddc63aee96d488c93311ee3efc65a19f7d8b"
+  },
+  "version": "v1.0.0"
+}
