@@ -4,3 +4,7 @@
 .env
 *.db
 *.sqlite
+
+# Local payment summary exports and reconciliation notes
+payment_*_summary.csv
+payment_reconciliation_note.txt
